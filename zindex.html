@@ -1,0 +1,65 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CSS Z-Index</title>
+
+    <style>
+        .container {
+            position: relative;
+            width: 400px;
+            height: 300px;
+            background: lightgray;
+            margin: 50px auto;
+        }
+
+        .box {
+            width: 150px;
+            height: 150px;
+            position: absolute;
+            color: white;
+            font-size: 25px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .box1 {
+            background: red;
+            top: 20px;
+            left: 20px;
+            z-index: 1;
+        }
+
+        .box2 {
+            background: blue;
+            top: 60px;
+            left: 60px;
+            z-index: 2;
+        }
+
+        .box3 {
+            background: green;
+            top: 100px;
+            left: 100px;
+            z-index: 3;
+        }
+
+        
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="box box1">Box 1</div>
+
+        <div class="box box2">Box 2</div>
+
+        <div class="box box3">Box 3</div>
+
+    </div>
+
+</body>
+</html>
