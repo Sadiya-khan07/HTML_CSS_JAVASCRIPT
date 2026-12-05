@@ -1,0 +1,101 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Flexbox Practice</title>
+
+    <style>
+        * {
+            margin: 0px;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f0f0;
+            padding: 30px;
+        }
+
+        h1 {
+            text-align: center;
+            margin-bottom: 25px;
+            color: #333;
+        }
+
+        h2 {
+            margin-bottom: 15px;
+            color: #444;
+        }
+
+        /* FLEXBOX CONTAINER */
+        .container {
+            display: flex;
+
+            /* Main axis alignment */
+            justify-content: space-around;
+
+            /* Cross axis alignment */
+            align-items: center;
+
+            /* Direction of items */
+            flex-direction: row;
+
+            /* Space between items */
+            gap: 10px;
+
+            /* Allow items to move to next line */
+            flex-wrap: wrap;
+
+            background-color: rgb(141, 250, 90);
+            padding: 20px;
+            border: 3px solid #333;
+            min-height: 250px;
+        }
+
+        /* FLEXBOX ITEMS */
+        .box {
+            width: 100px;
+            height: 100px;
+            background-color: #3498db;
+            color: white;
+            font-size: 25px;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+            border-radius: 10px;
+        }
+
+        .box:nth-child(2) {
+            background-color: #e74c3c;
+        }
+
+        .box:nth-child(3) {
+            background-color: #2ecc71;
+        }
+
+        .box:nth-child(4) {
+            background-color: #9b59b6;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>CSS Flexbox Practice</h1>
+
+    <h2>Flexbox Container</h2>
+
+    <div class="container">
+        <div class="box">1</div>
+        <div class="box">2</div>
+        <div class="box">3</div>
+        <div class="box">4</div>
+    </div>
+
+</body>
+</html>
