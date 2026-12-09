@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task Tracker</title>
+    <link rel="stylesheet" href="task.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>📝 Task Tracker</h1>
+            <p>organize your daily task easily</p>
+        </header>
+        <form id="taskForm">
+            <input type="text" id="taskInput" placeholder="Enter Your task" autocomplete="off">
+            <button type="submit" id="addBtn">Add Task</button>
+        </form>
+        <input type="text" id="searchInput" placeholder="🔍 Search tasks...">
+        <div class="filters">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="active">Active</button>
+            <button class="filter-btn" data-filter="done">Done</button>
+        </div>
+        <div class="task-info">
+            <span id="taskCount">0 Task</span>
+        </div>
+        <ul id="taskList"></ul>
+        <p id="emptyMessage">No task found Add a new task</p>
+    </div>
+    <script src="task.js"></script>
+    
+</body>
+</html>
